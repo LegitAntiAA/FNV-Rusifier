@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Game files, exports, translations and backups (do not publish)
+*.esp
+*.esm
+*.esl
+*.bsa
+*.ba2
+*.zip
+/Data/
+/backups/
+/output/
+/.fnv_state/
+/.fnv_strings/
+/.fnv-rusifier.lock
+/string_batches/
+/translated_batches/
+/untranslated*.json
+/translated*.json
+/untranslated_string.txt
+/translated_string.txt
+/*_report.json
+/*_errors.txt
+/strings_annotation_review.json
+/filtered_strings.*
+/detected_exclusions.txt
+/exclusion_review.json
+/unhandled_script_text.json
+/missing*.txt
+/keep_strings.txt
+/skip_strings.txt
+# Keep tracked templates, but avoid accidental new local settings files
+/config.local.json
+/known_translations.local.json
+/history/

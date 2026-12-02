@@ -1,0 +1,16 @@
+{
+  "game_path": "C:\\Games\\Fallout New Vegas",
+  "plugins_file": null,
+  "ini_file": null,
+  "loadorder_file": null,
+  "load_order_mode": "timestamps",
+  "exclude_official_plugins": true,
+  "excluded_plugins_file": "excluded_plugins.txt",
+  "source_encoding": "cp1251",
+  "source_encoding_overrides": {},
+  "winning_records_only": true,
+  "auto_exclude_detected_translations": false,
+  "require_resolved_translations": true,
+  "skip_technical_looking_text": true,
+  "maximum_translation_bytes": 1048576
+}
